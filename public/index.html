@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UniverTech - Centro Universitário de Tecnologia e Inovação</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.cdnfonts.com/css/open-sauce-one" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__logo">
+      <img src="images/logo.png" alt="Logo UniverTech" />
+    </div>
+    <nav class="header__nav" aria-label="Menu principal">
+      <ul class="header__menu">
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Cursos</a></li>
+        <li><a href="#">Quem Somos</a></li>
+        <li><a href="#">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <button class="header__btn">Inscreva-se</button>
+      <button class="header__btn header__btn--secondary">
+        <i class="fa-solid fa-user-graduate" aria-hidden="true" style="margin-right: 8px"></i>
+        Área do Aluno
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          Transforme seu futuro<br />com a UniverTech
+        </h1>
+        <p class="hero__subtitle">
+          Formação de excelência em tecnologia, inovação e gestão para quem
+          quer estar à frente do mercado.
+        </p>
+        <div class="hero__actions">
+          <button class="hero__btn">Inscreva-se Agora</button>
+          <button class="hero__btn hero__btn--secondary">Ver Cursos</button>
+        </div>
+      </div>
+      <div class="hero__image">
+        <img src="images/aluno.png" alt="Aluno UniverTech" />
+      </div>
+    </section>
+
+    <section class="courses-highlight">
+      <div class="courses-highlight__search">
+        <h2 class="courses-highlight__search-title">Encontre seu curso</h2>
+        <form class="courses-highlight__form">
+          <input type="text" placeholder="Busque seu curso..." class="courses-highlight__input" />
+          <button type="submit" class="courses-highlight__search-btn">
+            <i class="fa fa-search"></i> Buscar
+          </button>
+        </form>
+        <a href="#" class="courses-highlight__all-btn">Ver todos os cursos</a>
+      </div>
+      <div class="courses-highlight__featured">
+        <h2 class="courses-highlight__featured-title">
+          Explore nossos cursos em destaque
+        </h2>
+        <nav class="courses-highlight__nav" aria-label="Categorias de cursos">
+          <button class="courses-highlight__btn courses-highlight__btn--active">
+            Graduação
+          </button>
+          <button class="courses-highlight__btn">Técnicos</button>
+          <button class="courses-highlight__btn">Profissionalizantes</button>
+          <button class="courses-highlight__btn">Gratuitos</button>
+        </nav>
+        <div class="courses-highlight__cards">
+          <div class="course-card">
+            <img src="/public/images/curso-ads.png" alt="Curso Análise e Desenvolvimento de Sistemas"
+              class="course-card__img" />
+            <h3 class="course-card__title">
+              Análise e Desenvolvimento de Sistemas
+            </h3>
+            <p class="course-card__desc">Tecnólogo | 2 anos</p>
+            <a href="#" class="course-card__btn">Matricule-se</a>
+          </div>
+          <div class="course-card">
+            <img src="/public/images/dev-mobile.png" alt="Curso Desenvolvimento Mobile" class="course-card__img" />
+            <h3 class="course-card__title">Desenvolvimento Mobile</h3>
+            <p class="course-card__desc">Tecnólogo | 2 anos</p>
+            <a href="#" class="course-card__btn">Matricule-se</a>
+          </div>
+          <div class="course-card">
+            <img src="/public/images/dba.png" alt="Curso Banco de Dados" class="course-card__img" />
+            <h3 class="course-card__title">Banco de Dados</h3>
+            <p class="course-card__desc">Tecnólogo | 2,5 anos</p>
+            <a href="#" class="course-card__btn">Matricule-se</a>
+          </div>
+         
+      
+        
+          <!-- Adiciona mais cards conforme necessário -->
+        </div>
+      </div>
+    </section>
+
+    <section class="shine-opportunities">
+      <h2 class="shine-opportunities__title">
+        Oportunidades pra você brilhar
+      </h2>
+      <div class="shine-opportunities__cards">
+        <div class="shine-card">
+          <img src="/public/images/estagio.png" alt="Estágio em empresas parceiras" class="shine-card__img" />
+          <h3 class="shine-card__title">Estágio em Empresas Parceiras</h3>
+          <p class="shine-card__desc">
+            Conquiste experiência prática e acelere sua carreira com nossos
+            programas de estágio.
+          </p>
+          <a href="#" class="shine-card__btn">Saiba Mais</a>
+        </div>
+        <div class="shine-card">
+          <img src="images/intercambio.jpg" alt="Intercâmbio Acadêmico" class="shine-card__img" />
+          <h3 class="shine-card__title">Intercâmbio Acadêmico</h3>
+          <p class="shine-card__desc">
+            Estude no exterior e viva novas experiências em universidades
+            renomadas.
+          </p>
+          <a href="#" class="shine-card__btn">Saiba Mais</a>
+        </div>
+        <div class="shine-card">
+          <img src="images/inovacao.jpg" alt="Projetos de Inovação" class="shine-card__img" />
+          <h3 class="shine-card__title">Projetos de Inovação</h3>
+          <p class="shine-card__desc">
+            Participe de desafios e hackathons para desenvolver soluções
+            inovadoras.
+          </p>
+          <a href="#" class="shine-card__btn">Saiba Mais</a>
+        </div>
+        <!-- Adiciona mais cards conforme necessário -->
+      </div>
+    </section>
+
+    <section class="about-us">
+      <div class="about-us__container">
+        <div class="about-us__content">
+          <h2 class="about-us__title">Quem Somos</h2>
+          <p class="about-us__desc">
+            Somos a UniverTech, um centro universitário focado em tecnologia,
+            inovação e excelência acadêmica. Nossa missão é formar profissionais
+            preparados para os desafios do mercado, promovendo conhecimento,
+            ética e transformação social.<br /><br />
+            Com professores experientes, infraestrutura moderna e parcerias
+            estratégicas, oferecemos cursos de graduação, técnicos e
+            profissionalizantes que conectam você às melhores oportunidades do
+            setor.
+          </p>
+          <ul class="about-us__list">
+            <li><i class="fa fa-check-circle"></i> Ensino de qualidade e atualizado</li>
+            <li><i class="fa fa-check-circle"></i> Laboratórios e recursos tecnológicos</li>
+            <li><i class="fa fa-check-circle"></i> Parcerias com empresas líderes</li>
+            <li><i class="fa fa-check-circle"></i> Apoio à carreira e empregabilidade</li>
+          </ul>
+        </div>
+        <div class="about-us__image">
+          <img src="/public/images/equipe.png" alt="Equipe UniverTech" />
+        </div>
+      </div>
+    </section>
+
+    <section class="virtual-tour">
+      <div class="virtual-tour__container">
+        <div class="virtual-tour__content">
+          <h2 class="virtual-tour__title">Vídeos Institucionais e Tours Virtuais</h2>
+          <p class="virtual-tour__desc">
+            Apresentamos a infraestrutura e os diferenciais da UniverTech em vídeos institucionais e tours virtuais.
+            Descubra nossos laboratórios, salas de aula inovadoras e espaços colaborativos que fazem parte da sua
+            formação!
+          </p>
+        </div>
+        <div class="virtual-tour__videos">
+          <div class="virtual-tour__video">
+            <iframe width="360" height="202" src="https://www.youtube.com/embed/SEU_VIDEO_1"
+              title="Vídeo Institucional UniverTech" frameborder="0" allowfullscreen></iframe>
+            <span class="virtual-tour__caption">Vídeo Institucional</span>
+          </div>
+          <div class="virtual-tour__video">
+            <iframe width="360" height="202" src="https://www.youtube.com/embed/SEU_VIDEO_2"
+              title="Tour Virtual UniverTech" frameborder="0" allowfullscreen></iframe>
+            <span class="virtual-tour__caption">Tour Virtual</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="chatbot-widget">
+      <button class="chatbot-toggle" aria-label="Abrir Chat">
+        <i class="fa fa-comments"></i>
+      </button>
+      <div class="chatbot-window">
+        <div class="chatbot-header">
+          <span>Fale com a UniverTech</span>
+          <button class="chatbot-close" aria-label="Fechar Chat">&times;</button>
+        </div>
+        <div class="chatbot-messages">
+          <div class="chatbot-message chatbot-message--bot">
+            Olá! 👋 Como posso ajudar você hoje?
+          </div>
+        </div>
+        <form class="chatbot-form">
+          <input type="text" placeholder="Digite sua pergunta..." />
+          <button type="submit"><i class="fa fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <img src="images/logo.png" alt="Logo UniverTech" class="footer__logo" />
+        <p class="footer__desc">
+          UniverTech &copy; 2025 — Centro Universitário de Tecnologia e Inovação
+        </p>
+      </div>
+      <nav class="footer__nav" aria-label="Links institucionais">
+        <ul>
+          <li><a href="#">Início</a></li>
+          <li><a href="#">Cursos</a></li>
+          <li><a href="#">Quem Somos</a></li>
+          <li><a href="#">Contato</a></li>
+          <li><a href="#">Regulamento</a></li>
+        </ul>
+      </nav>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </footer>
+  <script src="/public/js/chat-index.js"></script>
+    <script src="/public/js/index.js"></script>
+</body>
+
+</html>
